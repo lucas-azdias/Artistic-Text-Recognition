@@ -162,6 +162,7 @@ In the [`manuscripts`](manuscripts) folder, it is possible to find the following
 | File | Description |
 |:--:|:--|
 | [**`Paper.pdf`**](manuscripts/Paper.pdf) | Final article drafted, covering the entire project development and its results. |
+| [**`Poster.pdf`**](manuscripts/Poster.pdf) | Poster for the presentation and exhibition of the project at SIBGRAPI 2026. |
 
 
 ---
